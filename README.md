@@ -46,3 +46,16 @@ Aktualne demo 1.3 można pobrać jako pojedynczy plik HTML. Zapisz go i otwórz 
 Pełna wersja 1.3 jest dostępna w lokalnym zestawie.
 
 [Archiwalny opis i wcześniejsze wydania](docs/README-wydania-do-2026-11-04.md)
+
+
+## Kod źródłowy TSI 1.4
+
+Wspólny runtime TSI 1.4 oraz kod pakietu `math-validator` są dostępne przez submoduł `tsi_runtime`, przypięty do oficjalnego wydania `tsi-1.4-2026-12-29`.
+
+Aby pobrać również ten kod:
+
+```bash
+git clone --recurse-submodules https://github.com/jbackk-lang/TSI-math-validator-5.git
+```
+
+Pakiet walidatora znajduje się w `tsi_runtime/TSI_lokalna/app/code/math_validator/`. Szczegóły: [TSI_INTEGRATION_1_4.md](TSI_INTEGRATION_1_4.md).
