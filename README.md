@@ -47,15 +47,28 @@ Pełna wersja 1.3 jest dostępna w lokalnym zestawie.
 
 [Archiwalny opis i wcześniejsze wydania](docs/README-wydania-do-2026-11-04.md)
 
+## Kod źródłowy — Math Validator i TSI 1.4
 
-## Kod źródłowy TSI 1.4
+Repozytorium udostępnia pełny pakiet źródłowy `math-validator` oraz wspólny snapshot źródeł TSI 1.4 przez submoduł `tsi_runtime`. To kod modułu, a nie wyłącznie dokumentacja, przykłady ani demo.
 
-Wspólny runtime TSI 1.4 oraz kod pakietu `math-validator` są dostępne przez submoduł `tsi_runtime`, przypięty do oficjalnego wydania `tsi-1.4-2026-12-29`.
+- **Kod walidatora:** `tsi_runtime/TSI_lokalna/app/code/math_validator/` — m.in. parser, pipeline walidacji, filtry, obsługa jednostek i macierzy, CLI, opcjonalne API HTTP, przykłady, testy i konfiguracja pakietu.
+- **Wspólny runtime TSI:** m.in. `tsi_runtime/TSI_lokalna/tsi_general/`, `tsi_runtime/TSI_lokalna/tsi_native/` oraz `tsi_runtime/TSI_lokalna/app/tsi_shared/`.
+- **Wersja źródeł:** submoduł jest przypięty do wydania `tsi-1.4-2026-12-29`, commit `272b5e9e492367b4851afb4c8be8b8070b74e6c9`. MUZ korzysta z tego samego snapshotu.
 
-Aby pobrać również ten kod:
+### Pobranie pełnych źródeł
+
+Klonuj repozytorium razem z submodułem:
 
 ```bash
 git clone --recurse-submodules https://github.com/jbackk-lang/TSI-math-validator-5.git
 ```
 
-Pakiet walidatora znajduje się w `tsi_runtime/TSI_lokalna/app/code/math_validator/`. Szczegóły: [TSI_INTEGRATION_1_4.md](TSI_INTEGRATION_1_4.md).
+Jeżeli repozytorium zostało już sklonowane bez submodułów:
+
+```bash
+git submodule update --init --recursive
+```
+
+Szczegóły struktury i integracji: [TSI_INTEGRATION_1_4.md](TSI_INTEGRATION_1_4.md).
+
+**Uwaga:** dostępność kodu źródłowego nie oznacza jeszcze potwierdzenia pełnego uruchomienia całej aplikacji na każdym komputerze. Informacje o zakresie testów i ograniczeniach integracji znajdują się w dokumencie integracyjnym. Licencje komponentów zewnętrznych i zależności pozostają odrębne — zobacz `THIRD_PARTY_NOTICES.md`.
