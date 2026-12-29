@@ -53,7 +53,7 @@ Hash powinien być zgodny z wartością powyżej i z plikiem SHA-256. Manifest s
 
 - **System:** Windows x64; do panelu wystarczy aktualna przeglądarka z JavaScriptem.
 - **Procesor:** uruchomienie sprawdzono na Intel Core i5-3470T. Podstawowe obliczenia i sprawdzony dialog działają na CPU.
-- **RAM i dysk:** 8 GB RAM, SSD i co najmniej 6 GB wolnego miejsca to zalecenie orientacyjne z zapasem na dane użytkownika, a nie formalnie zmierzone minimum. Pełna paczka wymaga dodatkowego miejsca na pobranie i rozpakowanie.
+- **RAM i dysk:** 8 GB RAM, SSD i co najmniej 8 GB wolnego miejsca to zalecenie orientacyjne z zapasem na dane użytkownika, a nie formalnie zmierzone minimum. Pełna paczka wymaga dodatkowego miejsca na pobranie i rozpakowanie.
 - **Internet:** podstawowe obliczenia i lokalny panel działają na komputerze użytkownika; wyszukiwanie online i zewnętrzne usługi AI wymagają połączenia.
 
 ## Co zmieniło się w 1.3
