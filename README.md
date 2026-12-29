@@ -34,9 +34,9 @@ Przygotowano pełne archiwum katalogu źródłowego `Pełne/Walidator`. Jest to 
 
 Paczka zachowuje zawartość katalogu źródłowego, w tym środowisko Python, biblioteki, cache, dane, modele/wagi oraz zagnieżdżone katalogi `.git`. Nie jest to odchudzona dystrybucja instalacyjna. Ze względu na kompletny charakter archiwum może zawierać składniki podlegające odrębnym licencjom.
 
-**Pobieranie:** [Pełne wydanie TSI Math Validator 5 — GitHub Releases](https://github.com/jbackk-lang/TSI-math-validator-5/releases/tag/tsi-math-validator-5-full-2026-12-29)
+**Docelowy adres wydania (link będzie aktywny po publikacji zasobów):** [TSI Math Validator 5 — GitHub Releases](https://github.com/jbackk-lang/TSI-math-validator-5/releases/tag/tsi-math-validator-5-full-2026-12-29)
 
-Do wydania dołączone są:
+Po utworzeniu wydania zostaną do niego dołączone:
 - `TSI-math-validator-5-PELNE.zip` — pełne archiwum;
 - `TSI-math-validator-5-MANIFEST.csv` — spis plików i metadane;
 - `TSI-math-validator-5-SHA256.txt` — suma kontrolna archiwum.
