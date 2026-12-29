@@ -1,6 +1,6 @@
 # TSI Math Validator 5
 
-**Wersja 1.3 · 13 listopada 2026 · Windows x64**
+**Wydanie aplikacji: 1.3 · wspólny runtime TSI: 1.4 · 13 listopada 2026 · Windows x64**
 
 TSI Math Validator to lokalny warsztat matematyczny dla uczniów, studentów i nauczycieli. Można w nim rozwiązać zadanie, obejrzeć wykres lub rysunek i sprawdzić własne kroki. Asystent TSI pomaga odczytać dane, uzupełnić brakującą informację i wyjaśnić obliczenie.
 
